@@ -110,5 +110,5 @@ A user is free to use other words that correspond to a similar meaning to a word
 -python test_input.py
 -streamlit run app.py
 
-## Ideal For:
-- Students learning compiler design
+## For Input and output check:
+- input.png,output.png,error handling.png
