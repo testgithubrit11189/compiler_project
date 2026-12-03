@@ -92,23 +92,5 @@ A user is free to use other words that correspond to a similar meaning to a word
 - **AStyle** (for clean C code formatting)
 - **NLTK** & **Pandas** (for tokenization and NLP utilities)
 
-## 📦 Installation
-
-1. **Clone the repository**:
--git clone https://github.com/yourusername/cd-project-smart-pseudocode-to-c.git
--cd cd-project-smart-pseudocode-to-c
-
-2.**Create Virtual Environment**
--python -m venv venv
--venv\Scripts\activate  # On Windows
-
-3. **Install Dependencies**
--pip install -r requirements.txt
--python -m spacy download en_core_web_lg
-
-4.**Usage**
--python test_input.py
--streamlit run app.py
-
 ## For Input and output check:
 - input.png,output.png,error handling.png
