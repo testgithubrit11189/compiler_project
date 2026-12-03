@@ -92,10 +92,6 @@ A user is free to use other words that correspond to a similar meaning to a word
 - **AStyle** (for clean C code formatting)
 - **NLTK** & **Pandas** (for tokenization and NLP utilities)
 
-## For Input and output check:
-- input.png,output.png,error handling.png
-
-
 ## 📸 Application Screenshots
 
 | Pseudocode Input | Generated C Code |
