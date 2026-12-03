@@ -94,3 +94,15 @@ A user is free to use other words that correspond to a similar meaning to a word
 
 ## For Input and output check:
 - input.png,output.png,error handling.png
+
+
+## 📸 Application Screenshots
+
+| Pseudocode Input | Generated C Code |
+| :---: | :---: |
+| ![Input](input.png) | ![Output](output.png) |
+
+### Error Handling
+
+![Error Handling](error%20handling.png)
+
